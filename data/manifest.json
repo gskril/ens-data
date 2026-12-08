@@ -1,10 +1,10 @@
 {
   "chain_id": 1,
   "start_block": 7000000,
-  "end_block": 26531431,
-  "end_block_hash": "0x4b964e6dbc18678ac2355dc3682898934aa48caf81bdef7fc2f723cfc0ed4554",
+  "end_block": 26581713,
+  "end_block_hash": "0xb63fdce60e85ec02734df3b19c02c6ef61ac5432a6b646bd0c4b69561d366f2d",
   "start_timestamp": 1546466952,
-  "end_timestamp": 1796081879,
+  "end_timestamp": 1796687063,
   "created_at": "2026-09-16T17:56:18.745440+00:00",
   "cryo_version": "0.3.2",
   "controllers": [
@@ -130,6 +130,13 @@
       "end_block": 26531431,
       "end_block_hash": "0x4b964e6dbc18678ac2355dc3682898934aa48caf81bdef7fc2f723cfc0ed4554",
       "requested_at": "2026-11-30T23:51:58.256301+00:00"
+    },
+    {
+      "previous_end_block": 26531431,
+      "previous_end_block_hash": "0x4b964e6dbc18678ac2355dc3682898934aa48caf81bdef7fc2f723cfc0ed4554",
+      "end_block": 26581713,
+      "end_block_hash": "0xb63fdce60e85ec02734df3b19c02c6ef61ac5432a6b646bd0c4b69561d366f2d",
+      "requested_at": "2026-12-08T00:00:27.294186+00:00"
     }
   ],
   "controller_additions": [
@@ -949,31 +956,35 @@
     [
       26481172,
       26531432
+    ],
+    [
+      26531432,
+      26581714
     ]
   ],
-  "event_count": 5347073,
+  "event_count": 5350619,
   "total_revenue_wei": "65135323812846597953526",
   "total_revenue_eth": "65135.323812846597953526",
   "renewal_overstatement_wei": "381825824093773183141594",
-  "v2_event_count": 24560,
-  "v2_total_revenue_usd": "336340.428301944000000000",
+  "v2_event_count": 28106,
+  "v2_total_revenue_usd": "383081.825326944000000000",
   "v2_valuation": "ENSv2 fees are stablecoin transfers (USDC, DAI) counted at $1 face value",
   "accounting_methods": {
     "controller_event": 3759057,
     "trace_oracle_and_refund": 24019,
     "controller_event_and_expiry_history": 654525,
     "oracle_rounds_and_expiry_history": 884912,
-    "v2_token_event": 24560
+    "v2_token_event": 28106
   },
   "daily_revenue_layout": "one row per UTC day; v1 source columns in ETH, total_revenue_eth, ENSv2 source columns in USD; total_revenue_usd last",
   "journal_payload_encoding": "JSON or Z1-prefixed zlib JSON",
   "legacy_split": "unavailable: reported separately as registration_combined_legacy",
   "scope": "Ethereum .eth permanent-registrar controller fees, including ENSv2 ETHRegistrar/ETHRenewerV1 stablecoin fees; excludes gas, secondary sales, 2017 auctions, subnames",
   "files_sha256": {
-    "events.csv.gz": "ee3d3e27f7d9cf6a61cb7af422c0171a3468e5d92559fc5fb49e7eb0cf3cd129",
-    "daily_revenue.csv": "7fdaf62590315b917e524bd67197c9445cd9481d80ffe4b4b02cf88bc9321b70",
-    "daily_revenue_by_source.csv": "7f1805e1ad44f7e59043e0668535031a7b9f58f9eeb88e66b31f02378765a032",
-    "daily_activity.csv": "ca80fd02290b4ba681d4b46d8cd4bcf3e6d06e58965ec7525aee511c57dfb018",
+    "events.csv.gz": "131bd2031af73551052ac44937368a1e49174e7a662388aa02d7e75c0feda923",
+    "daily_revenue.csv": "9e9bbbb341b689e293e904148dfb4e8cc3b1e164d9b50db2556e90a7e1fcdf19",
+    "daily_revenue_by_source.csv": "25800ef315ed9a459f9c954b7fdadaa803102e457a9c490b468f96f734583e42",
+    "daily_activity.csv": "d2340557f9d1109f10f890fc3aeab1021b52b564d7983d0a559bcce208fdfae9",
     "name_events/2019.csv": "f35c59ffc234ab45e965eb57ab85629160abbf10f4c7cbf24c028ba2e9905f33",
     "name_events/2020.csv": "4b4495822da313558d6fab7589b5ebb59ac8bc61b48756fc50ccd5f5794e0fab",
     "name_events/2021.csv": "b00ff3889d4d49543a887f074d8e901e51801d6b2e71fc363e01d6cef1116b8f",
@@ -983,8 +994,8 @@
     "name_events/2024.csv": "0d1aaf492c7c5eef6026d0eee6712f4ef7cf6f1c9b7a4190b35303197573e372",
     "name_events/2025.csv": "4cc63a344888091c6b8bdb37c98fd5261de77740c2a14c8f716f06bea3b9cb52",
     "name_events/2026.csv": "80cc5f89f601f12ed1478890b8689b26ca3efd125e3b51ece01321a0a6e2c289",
-    "name_events_v2/2026.csv": "69f70da28b14fd97a8f7aba34d9e4ba987f6a754c2cdedef636e20438a9548f7",
-    "daily_eth_usd.csv": "ba27b3a7e2a21fd5fa2af1061c2fa73018d9164de571e5633155df462641298b"
+    "name_events_v2/2026.csv": "554c65bb495e089857d572625dd13cdf77a2c882d16498dc87d2840102bb94ee",
+    "daily_eth_usd.csv": "fc2ed4bbdcd07b5092a4ac997381f6e4c5705736cad58634249c6ae4bf5364de"
   },
   "usd_conversion": {
     "source": "Chainlink ETH/USD",
