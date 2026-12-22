@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "start_block": 7000000,
+  "end_block": 26682098,
+  "end_block_hash": "0xa92e69a79108d6f3b14a56dfd1a2a0727e0970631568a083ae444aacd3669236",
+  "end_timestamp": 1797896279,
+  "event_count": 5358347,
+  "total_revenue_eth": "65135.323812846597953526",
+  "v2_event_count": 35834,
+  "v2_total_revenue_usd": "511090.087671642000000000",
+  "renewal_overstatement_eth": "381825.824093773183141594",
+  "daily_rows": 2911,
+  "total_usd_for_priced_days": "129845747.93",
+  "missing_price_revenue_days": 333,
+  "tests_passed": 50,
+  "files_sha256": {
+    "events.csv.gz": "7f20303f1a817eca7e5558c967f5457207f97c7c17e94f2d9805a92715850d77",
+    "daily_revenue.csv": "b51f12b2b9f5bc23b90bd066dcc88a39ef49b83f57623486c0b1372a612e7d27",
+    "daily_revenue_by_source.csv": "d85ab9abffdccfeeb161526c58c10d705b789f51422a77f65e643964df32f91d",
+    "daily_activity.csv": "297f5ef48ed5ce7a604a9435881d1369a2ac96fefcf114ff8ab2654363d6b516",
+    "name_events/2019.csv": "f35c59ffc234ab45e965eb57ab85629160abbf10f4c7cbf24c028ba2e9905f33",
+    "name_events/2020.csv": "4b4495822da313558d6fab7589b5ebb59ac8bc61b48756fc50ccd5f5794e0fab",
+    "name_events/2021.csv": "b00ff3889d4d49543a887f074d8e901e51801d6b2e71fc363e01d6cef1116b8f",
+    "name_events/2022-part1.csv": "7f659c13cd072941a51780f7b6c17c825d7235ed3fbccd7e1e5663cee2464cc3",
+    "name_events/2022-part2.csv": "aa502fa070c6d87b962eb317ac5a977e7f590dce55226c8b10fac374da78a884",
+    "name_events/2023.csv": "fff73db2d887fa779969b8992baade3d786711c331ec7408345c0e97126e515f",
+    "name_events/2024.csv": "0d1aaf492c7c5eef6026d0eee6712f4ef7cf6f1c9b7a4190b35303197573e372",
+    "name_events/2025.csv": "4cc63a344888091c6b8bdb37c98fd5261de77740c2a14c8f716f06bea3b9cb52",
+    "name_events/2026.csv": "80cc5f89f601f12ed1478890b8689b26ca3efd125e3b51ece01321a0a6e2c289",
+    "name_events_v2/2026.csv": "2d7237bc2013ea08a5ae90fbabdbf228566a850e1746727956bb6c9ee8a20e41",
+    "daily_eth_usd.csv": "47d08bb3d755ae634c175ff88cf0729a80198b9648572a9643609f1c0f5cdf33"
+  },
+  "checks": [
+    "all export SHA-256 hashes",
+    "journal event count and snapshot anchor",
+    "contiguous matching revenue and expiry coverage",
+    "zero-filled UTC dates and boundary coverage",
+    "exact daily and source revenue and refund sums",
+    "activity counts and durations reconcile with sources",
+    "daily USD independently reconciled with Decimal arithmetic",
+    "yearly name export counts and exact revenue",
+    "ENSv2 USD sources reconcile across daily revenue, source, activity and name_events_v2 exports",
+    "post-handover days carry zero ETH revenue and USD equals v2 stablecoin revenue"
+  ],
+  "archive": {
+    "status": "passed",
+    "archive_file_count": 3133,
+    "archive_bytes": 4331018118,
+    "checks": [
+      "SQLite structural integrity and event count",
+      "every archived file SHA-256 matches source",
+      "gzip integrity",
+      "no Git-tracked data files in archive",
+      "only raw evidence, journal, and event audit"
+    ],
+    "directory": "releases/snapshot-2026-12-21",
+    "parts_sha256": {
+      "snapshot-2026-12-21-evidence.tar.gz.part-000": "1d2871491568992a59eb18530c266d7f21f166a194a991e2bc6edbe424608205",
+      "snapshot-2026-12-21-evidence.tar.gz.part-001": "83af77d348cb3aab9c6e2e8b8bfb78874638e8a391c3f1a52fb5d9dbc8324404",
+      "snapshot-2026-12-21-evidence.tar.gz.part-002": "52c07a57a8aab5378dd9138f124567422a119cd2ca117b128856f3a955cb0de0",
+      "snapshot-2026-12-21-evidence.tar.gz.part-003": "395b4eec1a481e5b915e12026ce5bef80ef75ee454f2d2129cd82063146b7807",
+      "snapshot-2026-12-21-evidence.tar.gz.part-004": "0b94ce22a89db5fe250f46d6808cbcff165fe26386eada2d030f5b2cc0dc1e79",
+      "snapshot-2026-12-21-evidence.tar.gz.part-005": "8795f280d5069bc9864a0f560b77ea24cafa030555592b6a196570de87bafc64"
+    },
+    "packaging_code_commit": "12808d5934147b374e9652dc37df847cc8fb26b3",
+    "snapshot_git_ref": "refs/tags/snapshot-2026-12-21",
+    "release_url": "https://github.com/gskril/ens-data/releases/tag/snapshot-2026-12-21"
+  }
+}
